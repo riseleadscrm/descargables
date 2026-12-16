@@ -7,6 +7,7 @@ Aquí están todas las guías que te prometimos en los videos. Busca la palabra 
 
 | Palabra | Guía |
 |---|---|
+| **WIDGETS** | [10 widgets de Claude para copiar y pegar](widgets/) |
 | **MAC** | [Deja que ChatGPT use tu Mac por ti, con Skydive](mac/) |
 | **LIVE** | [Gemini Live ve tu pantalla y sigue trabajando cuando cuelgas](live/) |
 | **NEGOCIO** | [El plugin Business de Gemini, tu analista de negocio](negocio/) |
