@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<header class="top">
+  <a href="{{ '/' | relative_url }}"><img src="{{ '/assets/rise-logo.png' | relative_url }}" alt="RISE IA" class="logo"></a>
+</header>
+<main class="wrap">
+  {% if page.palabra %}<div class="kicker">Comentaste {{ page.palabra }}</div>{% endif %}
+  {% if page.title %}<h1>{{ page.title }}</h1>{% endif %}
+  {% if page.description and page.palabra %}<p class="lead">{{ page.description }}</p>{% endif %}
+  {{ content }}
+  <section class="cta">
+    <h2>¿Quieres que tu empresa trabaje con IA?</h2>
+    <p>En RISE creamos asistentes de IA que responden, califican y agendan a cada cliente que le escribe a tu negocio por WhatsApp e Instagram.</p>
+    <a class="btn" href="{{ site.whatsapp }}">Escríbenos por WhatsApp</a>
+  </section>
+  {% if page.palabra %}<p class="back"><a href="{{ '/' | relative_url }}">← Ver todos los recursos</a></p>{% endif %}
+</main>
+<footer class="foot">RISE IA · Recursos gratis</footer>
+</body>
+</html>

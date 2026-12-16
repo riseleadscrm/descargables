@@ -1,0 +1,8 @@
+title: Recursos gratis de RISE IA
+description: Las guías que te prometimos en cada video, paso a paso y con los links oficiales.
+lang: es
+markdown: kramdown
+whatsapp: "https://wa.me/573212809490?text=Quiero%20que%20mi%20empresa%20sea%20IA%20First"
+exclude:
+  - README.md
+  - CLAUDE.md

@@ -1,0 +1,19 @@
+---
+layout: default
+title: Recursos gratis de RISE IA
+---
+
+Aquí están todas las guías que te prometimos en los videos. Busca la palabra que comentaste y abre la tuya.
+
+| Palabra | Guía |
+|---|---|
+| **MAC** | [Deja que ChatGPT use tu Mac por ti, con Skydive](mac/) |
+| **LIVE** | [Gemini Live ve tu pantalla y sigue trabajando cuando cuelgas](live/) |
+| **NEGOCIO** | [El plugin Business de Gemini, tu analista de negocio](negocio/) |
+| **MUSE** | [Muse, la IA de Meta para negocios, conectada a tu CRM](muse/) |
+| **FOTOS** | [Fotos de producto profesionales con Nano Banana 3](fotos/) |
+| **CORA** | [Diseña todo tu contenido con Cora, la IA de Canva](cora/) |
+| **EXPLORE** | [Herramientas listas para tu negocio con Claude Explore](explore/) |
+| **VERIFICA** | [Verifica lo que dice la IA antes de publicarlo, con Lenz](verifica/) |
+| **VIKTOR** | [Contrata a Viktor, un empleado de IA que trabaja por metas](viktor/) |
+| **WAN** | [Crea videos con IA gratis con Wan 2.2](wan/) |
