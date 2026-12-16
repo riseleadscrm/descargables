@@ -4,6 +4,7 @@ title: Crea videos con IA gratis con Wan 2.2
 description: Cómo usar Wan, el modelo de video de código abierto de Alibaba, y cómo poner a Claude de director.
 palabra: WAN
 permalink: /wan/
+logo: /assets/logos/wan.png
 ---
 
 ## Links oficiales
