@@ -4,6 +4,7 @@ title: Herramientas listas para tu negocio con Claude Explore
 description: Encuentra apps, calculadoras y tableros hechos con Claude, copia el que te sirva y adáptalo a tu empresa.
 palabra: EXPLORE
 permalink: /explore/
+logo: /assets/logos/explore.png
 ---
 
 ## Link oficial

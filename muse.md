@@ -4,6 +4,7 @@ title: Muse, la IA de Meta para negocios, ahora conectada a tu CRM
 description: Qué es Muse for Small Business, con qué herramientas se conecta y cómo aprovecharlo sin perder el seguimiento de tus clientes.
 palabra: MUSE
 permalink: /muse/
+logo: /assets/logos/muse.png
 ---
 
 ## Qué es

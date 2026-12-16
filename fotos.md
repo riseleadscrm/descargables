@@ -4,6 +4,7 @@ title: Fotos de producto profesionales con Nano Banana 3
 description: Crea y edita las fotos de tu negocio con el nuevo modelo de imágenes de Google dentro de Gemini.
 palabra: FOTOS
 permalink: /fotos/
+logo: /assets/logos/fotos.png
 ---
 
 ## Links oficiales

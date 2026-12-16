@@ -4,6 +4,7 @@ title: Contrata a Viktor, un empleado de IA que trabaja por metas
 description: Dale a Viktor un objetivo con fecha y límites, y que planee y haga el trabajo dentro de tu Slack, Teams o correo.
 palabra: VIKTOR
 permalink: /viktor/
+logo: /assets/logos/viktor.png
 ---
 
 ## Link oficial

@@ -4,6 +4,7 @@ title: El plugin Business de Gemini, tu analista de negocio
 description: Cómo activar el plugin Business en Gemini y los prompts para compararte con tu competencia, preparar reuniones y analizar resultados.
 palabra: NEGOCIO
 permalink: /negocio/
+logo: /assets/logos/negocio.png
 ---
 
 ## Links oficiales

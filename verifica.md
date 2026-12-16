@@ -4,6 +4,7 @@ title: Verifica lo que dice la IA antes de publicarlo, con Lenz
 description: Conecta Lenz a Claude y revisa datos, cifras y fuentes de tus textos contra fuentes públicas.
 palabra: VERIFICA
 permalink: /verifica/
+logo: /assets/logos/verifica.png
 ---
 
 ## Links oficiales

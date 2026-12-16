@@ -4,6 +4,7 @@ title: Gemini Live ve tu pantalla y sigue trabajando cuando cuelgas
 description: Las mejores formas de usar la nueva versión de Gemini Live en tu negocio, desde el celular.
 palabra: LIVE
 permalink: /live/
+logo: /assets/logos/live.png
 ---
 
 ## Links oficiales

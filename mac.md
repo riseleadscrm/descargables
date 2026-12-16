@@ -4,6 +4,7 @@ title: Deja que ChatGPT use tu Mac por ti, con Skydive
 description: Cómo funciona Skydive en la app de ChatGPT para Mac y 5 tareas de tu negocio que le puedes delegar.
 palabra: MAC
 permalink: /mac/
+logo: /assets/logos/mac.png
 ---
 
 ## Link oficial

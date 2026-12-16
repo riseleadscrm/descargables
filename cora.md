@@ -4,6 +4,7 @@ title: Diseña todo tu contenido con Cora, la IA de Canva
 description: Pídele a Cora una campaña completa en una sola conversación — posts, historias, presentaciones y páginas web.
 palabra: CORA
 permalink: /cora/
+logo: /assets/logos/cora.png
 ---
 
 ## Link oficial
