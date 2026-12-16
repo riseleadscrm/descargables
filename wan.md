@@ -5,6 +5,7 @@ description: Cómo usar Wan, el modelo de video de código abierto de Alibaba, y
 palabra: WAN
 permalink: /wan/
 logo: /assets/logos/wan.png
+logo_oscuro: true
 ---
 
 ## Links oficiales

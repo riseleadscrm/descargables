@@ -29,3 +29,4 @@ th{color:var(--accent2)}
 .foot{text-align:center;color:var(--muted);font-size:13px;padding:24px}
 .toollogo{display:inline-flex;align-items:center;justify-content:center;background:#fff;border-radius:18px;padding:14px 22px;margin:16px 0 4px}
 .toollogo img{height:48px;width:auto;max-width:220px;display:block}
+.toollogo.oscuro{background:#1a1233;border:1px solid var(--line)}
