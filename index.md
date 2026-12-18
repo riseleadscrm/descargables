@@ -7,6 +7,7 @@ Aquí están todas las guías que te prometimos en los videos. Busca la palabra 
 
 | Palabra | Guía |
 |---|---|
+| **DICTADO** | [Habla y la IA escribe por ti en cualquier app](dictado/) |
 | **DOTS · MUSE · GROK · DUET** | [Dots, Muse, Grok Bot y Claude Duet: cuál elegir](agentes/) |
 | **WIDGETS** | [10 widgets de Claude para copiar y pegar](widgets/) |
 | **MAC** | [Deja que ChatGPT use tu Mac por ti, con Skydive](mac/) |
