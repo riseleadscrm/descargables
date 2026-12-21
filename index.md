@@ -7,6 +7,7 @@ Aquí están todas las guías que te prometimos en los videos. Busca la palabra 
 
 | Palabra | Guía |
 |---|---|
+| **OUTLOOK · CORREO** | [Claude dentro de Outlook, para que tu correo se organice solo](outlook/) |
 | **TIENDA** | [Tu tienda Shopify vende sola en el chat, con Gladly](tienda/) |
 | **IMAGEN** | [Crea los anuncios de tu negocio con Midjourney V9](imagen/) |
 | **MUSICA** | [Crea la canción de tu marca con Lyria 4](musica/) |
