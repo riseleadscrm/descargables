@@ -58,7 +58,7 @@ Al terminar te queda la transcripción y las notas. Puedes guardarlas solo en tu
 Si no tienes Mac o no quieres esperar el acceso anticipado, la app de Claude para computador trae **Quick Write** en beta, incluso en el plan gratis.
 
 1. Descarga o actualiza la app de Claude desde [claude.ai/download](https://claude.ai/download).
-2. En **Configuración**, activa **Quick Write**.
+2. Ve a **Configuración → Desktop app** y, en **Quick write**, activa **Dictate anywhere**. (Guía completa: [riseleadscrm.github.io/descargables/escribe](../escribe/))
 3. Haz clic en cualquier campo de texto y **mantén presionado el atajo de dictado** mientras hablas.
 4. Con el **segundo atajo** le das una instrucción y te redacta el texto. Por ejemplo: "respóndele que sí podemos el jueves y pregúntale la dirección".
 
