@@ -7,6 +7,7 @@ Aquí están todas las guías que te prometimos en los videos. Busca la palabra 
 
 | Palabra | Guía |
 |---|---|
+| **OPUS** | [Saca el máximo de Claude Opus 5.6](opus/) |
 | **ESCRIBE** | [Habla y Claude escribe por ti en cualquier app, con Quick Write](escribe/) |
 | **OUTLOOK · CORREO** | [Claude dentro de Outlook, para que tu correo se organice solo](outlook/) |
 | **TIENDA** | [Tu tienda Shopify vende sola en el chat, con Gladly](tienda/) |
