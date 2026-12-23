@@ -7,6 +7,7 @@ Aquí están todas las guías que te prometimos en los videos. Busca la palabra 
 
 | Palabra | Guía |
 |---|---|
+| **CLAUDE** | [Las 5 funciones nuevas de Claude que no estás usando](claude/) |
 | **OPUS** | [Saca el máximo de Claude Opus 5.6](opus/) |
 | **ESCRIBE** | [Habla y Claude escribe por ti en cualquier app, con Quick Write](escribe/) |
 | **OUTLOOK · CORREO** | [Claude dentro de Outlook, para que tu correo se organice solo](outlook/) |
