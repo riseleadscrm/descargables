@@ -41,7 +41,7 @@ Mantienes presionada una tecla, hablas, y tu texto aparece donde está el cursor
 **Pruébalo con:**
 > "Responde este correo diciendo que sí podemos el [día] y pidiendo [lo que necesitas]."
 
-Guía completa: [guía ESCRIBE](../escribe/)
+Guía completa: [ábrela aquí](../escribe/)
 
 ## 2. Traducción en vivo: tu intérprete en la mesa
 
@@ -67,7 +67,7 @@ Claude entra a tu Outlook. Organiza los correos sin leer, resume hilos largos y 
 **Pruébalo con:**
 > "Organiza mis correos sin leer y dime cuáles necesitan respuesta hoy."
 
-Guía completa: [guía OUTLOOK](../outlook/)
+Guía completa: [ábrela aquí](../outlook/)
 
 ## 4. Claude Duet: como tener a alguien más en tu equipo
 
@@ -81,7 +81,7 @@ Es una app aparte donde le escribes a Claude como a un compañero de trabajo, in
 **Pruébalo con:**
 > "Necesito el informe de ventas de [mes] con los datos de [mi hoja de Google Sheets]. Hazme un PDF con las 3 conclusiones principales y una presentación de 8 diapositivas para mi reunión del [día]."
 
-Más detalles: [guía AGENTES](../agentes/#duet)
+Más detalles: [ábrela aquí](../agentes/#duet)
 
 ## 5. Widgets: tu negocio en la pantalla del celular
 
@@ -92,7 +92,7 @@ Le pides a Claude un widget y él lo crea para la pantalla de inicio de tu celul
 
 Después lo agregas desde la pantalla de inicio de tu celular, como cualquier otro widget.
 
-Guía completa con 10 widgets para copiar y pegar: [guía WIDGETS](../widgets/)
+Guía completa con 10 widgets para copiar y pegar: [ábrela aquí](../widgets/)
 
 ## Antes de empezar
 
