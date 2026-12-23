@@ -7,6 +7,9 @@ Aquí están todas las guías que te prometimos en los videos. Busca la palabra 
 
 | Palabra | Guía |
 |---|---|
+| **DOTMAIL** | [Dale a tu asistente de ChatGPT su propio correo](dotmail/) |
+| **SEGURIDAD** | [Las fallas que encontró la IA en la seguridad de internet: qué revisar](seguridad/) |
+| **ASTRA** | [Cómo encontrar y usar GPT-6.3 Astra](astra/) |
 | **SEMANA** | [Las 5 noticias de IA de la semana que tu negocio debe aprovechar](semana/) |
 | **CLAUDE** | [Las 5 funciones nuevas de Claude que no estás usando](claude/) |
 | **OPUS** | [Saca el máximo de Claude Opus 5.6](opus/) |
